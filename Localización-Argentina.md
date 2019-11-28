@@ -1,2 +1,3 @@
-Documentación en general
-[MCP](https://github.com/tiiselam/ar03/wiki/MCP)
+Documentación en general sobre:
+[Medios de Cobro Pago](https://github.com/tiiselam/ar03/wiki/MCP)
+[Listador de impuestos](https://github.com/tiiselam/ar03/wiki/MCP)
