@@ -1,3 +1,3 @@
 Documentación en general sobre:
-* [Medios de Cobro Pago](https://github.com/tiiselam/ar03/wiki/MCP)
+* [MCP - Medios de Cobro Pago](https://github.com/tiiselam/ar03/wiki/MCP)
 * [Listador de impuestos](https://github.com/tiiselam/ar03/wiki/MCP)
